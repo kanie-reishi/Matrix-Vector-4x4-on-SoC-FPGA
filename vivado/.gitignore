@@ -1,0 +1,25 @@
+# Xilinx Vivado gitignore
+
+# Logs and Debug
+*.jou
+*.log
+*.str
+*.dmp
+*.zip
+
+# Vivado generated directories
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Bitstreams and other output files
+*.bit
+*.bin
+*.mmi
+*.dcp
+*.hdf
+*.xsa
+*.ltx

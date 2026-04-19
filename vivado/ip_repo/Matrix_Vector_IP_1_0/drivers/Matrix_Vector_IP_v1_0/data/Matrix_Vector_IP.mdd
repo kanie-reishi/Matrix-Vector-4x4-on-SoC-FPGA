@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER Matrix_Vector_IP
+	OPTION supported_peripherals = (Matrix_Vector_IP);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = Matrix_Vector_IP;
+END DRIVER

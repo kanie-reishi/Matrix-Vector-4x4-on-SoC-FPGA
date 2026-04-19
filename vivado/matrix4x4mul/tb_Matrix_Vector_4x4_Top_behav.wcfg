@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_Matrix_Vector_4x4_Top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_Matrix_Vector_4x4_Top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="62.788 ns"></ZoomEndTime>
+      <Cursor1Time time="1,165.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="125"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="144" />
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/RST" type="logic">
+      <obj_property name="ElementShortName">RST</obj_property>
+      <obj_property name="ObjectShortName">RST</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/wvalid_i" type="logic">
+      <obj_property name="ElementShortName">wvalid_i</obj_property>
+      <obj_property name="ObjectShortName">wvalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/waddr_i" type="array">
+      <obj_property name="ElementShortName">waddr_i[6:0]</obj_property>
+      <obj_property name="ObjectShortName">waddr_i[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/wdata_i" type="array">
+      <obj_property name="ElementShortName">wdata_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wdata_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/arvalid_i" type="logic">
+      <obj_property name="ElementShortName">arvalid_i</obj_property>
+      <obj_property name="ObjectShortName">arvalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/raddr_i" type="array">
+      <obj_property name="ElementShortName">raddr_i[2:0]</obj_property>
+      <obj_property name="ObjectShortName">raddr_i[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/rdata_o" type="array">
+      <obj_property name="ElementShortName">rdata_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rdata_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/input_mem" type="array">
+      <obj_property name="ElementShortName">input_mem[0:1999][31:0]</obj_property>
+      <obj_property name="ObjectShortName">input_mem[0:1999][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/golden_mem" type="array">
+      <obj_property name="ElementShortName">golden_mem[0:399][31:0]</obj_property>
+      <obj_property name="ObjectShortName">golden_mem[0:399][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/tc" type="array">
+      <obj_property name="ElementShortName">tc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">tc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/base_in" type="array">
+      <obj_property name="ElementShortName">base_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">base_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/base_golden" type="array">
+      <obj_property name="ElementShortName">base_golden[31:0]</obj_property>
+      <obj_property name="ObjectShortName">base_golden[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/pass_count" type="array">
+      <obj_property name="ElementShortName">pass_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pass_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/fail_count" type="array">
+      <obj_property name="ElementShortName">fail_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fail_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/expected" type="array">
+      <obj_property name="ElementShortName">expected[31:0]</obj_property>
+      <obj_property name="ObjectShortName">expected[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/actual" type="array">
+      <obj_property name="ElementShortName">actual[31:0]</obj_property>
+      <obj_property name="ObjectShortName">actual[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/arvalid_req_r" type="logic">
+      <obj_property name="ElementShortName">arvalid_req_r</obj_property>
+      <obj_property name="ObjectShortName">arvalid_req_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/raddr_req_r" type="array">
+      <obj_property name="ElementShortName">raddr_req_r[2:0]</obj_property>
+      <obj_property name="ObjectShortName">raddr_req_r[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/arvalid_ff_r" type="logic">
+      <obj_property name="ElementShortName">arvalid_ff_r</obj_property>
+      <obj_property name="ObjectShortName">arvalid_ff_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/raddr_ff_r" type="array">
+      <obj_property name="ElementShortName">raddr_ff_r[2:0]</obj_property>
+      <obj_property name="ObjectShortName">raddr_ff_r[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/RST" type="logic">
+      <obj_property name="ElementShortName">RST</obj_property>
+      <obj_property name="ObjectShortName">RST</obj_property>
+      <obj_property name="CustomSignalColor">#FF0000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/awvalid_i" type="logic">
+      <obj_property name="ElementShortName">awvalid_i</obj_property>
+      <obj_property name="ObjectShortName">awvalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/waddr_i" type="array">
+      <obj_property name="ElementShortName">waddr_i[6:0]</obj_property>
+      <obj_property name="ObjectShortName">waddr_i[6:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/wdata_i" type="array">
+      <obj_property name="ElementShortName">wdata_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wdata_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/arvalid_i" type="logic">
+      <obj_property name="ElementShortName">arvalid_i</obj_property>
+      <obj_property name="ObjectShortName">arvalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/raddr_i" type="array">
+      <obj_property name="ElementShortName">raddr_i[2:0]</obj_property>
+      <obj_property name="ObjectShortName">raddr_i[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/rdata_o" type="array">
+      <obj_property name="ElementShortName">rdata_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rdata_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/load_flag_o" type="logic">
+      <obj_property name="ElementShortName">load_flag_o</obj_property>
+      <obj_property name="ObjectShortName">load_flag_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/start_flag_o" type="logic">
+      <obj_property name="ElementShortName">start_flag_o</obj_property>
+      <obj_property name="ObjectShortName">start_flag_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/done_flag_o" type="logic">
+      <obj_property name="ElementShortName">done_flag_o</obj_property>
+      <obj_property name="ObjectShortName">done_flag_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/complete_i" type="logic">
+      <obj_property name="ElementShortName">complete_i</obj_property>
+      <obj_property name="ObjectShortName">complete_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/state_i" type="array">
+      <obj_property name="ElementShortName">state_i[1:0]</obj_property>
+      <obj_property name="ObjectShortName">state_i[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/MBM_waddr_o" type="array">
+      <obj_property name="ElementShortName">MBM_waddr_o[3:0]</obj_property>
+      <obj_property name="ObjectShortName">MBM_waddr_o[3:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/MBM_awvalid_o" type="logic">
+      <obj_property name="ElementShortName">MBM_awvalid_o</obj_property>
+      <obj_property name="ObjectShortName">MBM_awvalid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/MBM_wdata_o" type="array">
+      <obj_property name="ElementShortName">MBM_wdata_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MBM_wdata_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VIBM_waddr_o" type="array">
+      <obj_property name="ElementShortName">VIBM_waddr_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">VIBM_waddr_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VIBM_awvalid_o" type="logic">
+      <obj_property name="ElementShortName">VIBM_awvalid_o</obj_property>
+      <obj_property name="ObjectShortName">VIBM_awvalid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VIBM_wdata_o" type="array">
+      <obj_property name="ElementShortName">VIBM_wdata_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VIBM_wdata_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VOM_raddr_o" type="array">
+      <obj_property name="ElementShortName">VOM_raddr_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">VOM_raddr_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VOM_arvalid_o" type="logic">
+      <obj_property name="ElementShortName">VOM_arvalid_o</obj_property>
+      <obj_property name="ObjectShortName">VOM_arvalid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VOM_rdata_i" type="array">
+      <obj_property name="ElementShortName">VOM_rdata_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VOM_rdata_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/arvalid_r" type="logic">
+      <obj_property name="ElementShortName">arvalid_r</obj_property>
+      <obj_property name="ObjectShortName">arvalid_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/raddr_r" type="array">
+      <obj_property name="ElementShortName">raddr_r[2:0]</obj_property>
+      <obj_property name="ObjectShortName">raddr_r[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/RST" type="logic">
+      <obj_property name="ElementShortName">RST</obj_property>
+      <obj_property name="ObjectShortName">RST</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/load_flag_i" type="logic">
+      <obj_property name="ElementShortName">load_flag_i</obj_property>
+      <obj_property name="ObjectShortName">load_flag_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/start_flag_i" type="logic">
+      <obj_property name="ElementShortName">start_flag_i</obj_property>
+      <obj_property name="ObjectShortName">start_flag_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/done_flag_i" type="logic">
+      <obj_property name="ElementShortName">done_flag_i</obj_property>
+      <obj_property name="ObjectShortName">done_flag_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/complete_o" type="logic">
+      <obj_property name="ElementShortName">complete_o</obj_property>
+      <obj_property name="ObjectShortName">complete_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/state_o" type="array">
+      <obj_property name="ElementShortName">state_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">state_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/execute_o" type="logic">
+      <obj_property name="ElementShortName">execute_o</obj_property>
+      <obj_property name="ObjectShortName">execute_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/CTRL_MBM_raddr_o" type="array">
+      <obj_property name="ElementShortName">CTRL_MBM_raddr_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_MBM_raddr_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/CTRL_MBM_rd_en_o" type="logic">
+      <obj_property name="ElementShortName">CTRL_MBM_rd_en_o</obj_property>
+      <obj_property name="ObjectShortName">CTRL_MBM_rd_en_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/CTRL_VIBM_rd_en_o" type="logic">
+      <obj_property name="ElementShortName">CTRL_VIBM_rd_en_o</obj_property>
+      <obj_property name="ObjectShortName">CTRL_VIBM_rd_en_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/last_row_w" type="logic">
+      <obj_property name="ElementShortName">last_row_w</obj_property>
+      <obj_property name="ObjectShortName">last_row_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/current_state" type="array">
+      <obj_property name="ElementShortName">current_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">current_state[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/next_state" type="array">
+      <obj_property name="ElementShortName">next_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">next_state[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/CTRL_MBM_raddr_r" type="array">
+      <obj_property name="ElementShortName">CTRL_MBM_raddr_r[1:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_MBM_raddr_r[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/RST" type="logic">
+      <obj_property name="ElementShortName">RST</obj_property>
+      <obj_property name="ObjectShortName">RST</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/execute_i" type="logic">
+      <obj_property name="ElementShortName">execute_i</obj_property>
+      <obj_property name="ObjectShortName">execute_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/M_data0_i" type="array">
+      <obj_property name="ElementShortName">M_data0_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">M_data0_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/M_data1_i" type="array">
+      <obj_property name="ElementShortName">M_data1_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">M_data1_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/M_data2_i" type="array">
+      <obj_property name="ElementShortName">M_data2_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">M_data2_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/M_data3_i" type="array">
+      <obj_property name="ElementShortName">M_data3_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">M_data3_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/VI_data0_i" type="array">
+      <obj_property name="ElementShortName">VI_data0_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VI_data0_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/VI_data1_i" type="array">
+      <obj_property name="ElementShortName">VI_data1_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VI_data1_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/VI_data2_i" type="array">
+      <obj_property name="ElementShortName">VI_data2_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VI_data2_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/VI_data3_i" type="array">
+      <obj_property name="ElementShortName">VI_data3_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VI_data3_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/VO_data_o" type="array">
+      <obj_property name="ElementShortName">VO_data_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VO_data_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/VO_data_valid_o" type="logic">
+      <obj_property name="ElementShortName">VO_data_valid_o</obj_property>
+      <obj_property name="ObjectShortName">VO_data_valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/arbiter_MBM_waddr_i" type="array">
+      <obj_property name="ElementShortName">arbiter_MBM_waddr_i[3:0]</obj_property>
+      <obj_property name="ObjectShortName">arbiter_MBM_waddr_i[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/arbiter_MBM_awvalid_i" type="logic">
+      <obj_property name="ElementShortName">arbiter_MBM_awvalid_i</obj_property>
+      <obj_property name="ObjectShortName">arbiter_MBM_awvalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/arbiter_MBM_wdata_i" type="array">
+      <obj_property name="ElementShortName">arbiter_MBM_wdata_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">arbiter_MBM_wdata_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/CTRL_MBM_raddr_i" type="array">
+      <obj_property name="ElementShortName">CTRL_MBM_raddr_i[1:0]</obj_property>
+      <obj_property name="ObjectShortName">CTRL_MBM_raddr_i[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/CTRL_MBM_rd_en_i" type="logic">
+      <obj_property name="ElementShortName">CTRL_MBM_rd_en_i</obj_property>
+      <obj_property name="ObjectShortName">CTRL_MBM_rd_en_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/M_data0_o" type="array">
+      <obj_property name="ElementShortName">M_data0_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">M_data0_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/M_data1_o" type="array">
+      <obj_property name="ElementShortName">M_data1_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">M_data1_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/M_data2_o" type="array">
+      <obj_property name="ElementShortName">M_data2_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">M_data2_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/M_data3_o" type="array">
+      <obj_property name="ElementShortName">M_data3_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">M_data3_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/bank_select_w" type="array">
+      <obj_property name="ElementShortName">bank_select_w[1:0]</obj_property>
+      <obj_property name="ObjectShortName">bank_select_w[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/mem_bank_addr_w" type="array">
+      <obj_property name="ElementShortName">mem_bank_addr_w[1:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_bank_addr_w[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/mem_bank_0_r" type="array">
+      <obj_property name="ElementShortName">mem_bank_0_r[0:3][31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_bank_0_r[0:3][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/mem_bank_1_r" type="array">
+      <obj_property name="ElementShortName">mem_bank_1_r[0:3][31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_bank_1_r[0:3][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/mem_bank_2_r" type="array">
+      <obj_property name="ElementShortName">mem_bank_2_r[0:3][31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_bank_2_r[0:3][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/mem_bank_3_r" type="array">
+      <obj_property name="ElementShortName">mem_bank_3_r[0:3][31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_bank_3_r[0:3][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/AWIDTH" type="array">
+      <obj_property name="ElementShortName">AWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/DWIDTH" type="array">
+      <obj_property name="ElementShortName">DWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/MEM_BANK_0_SELECT" type="array">
+      <obj_property name="ElementShortName">MEM_BANK_0_SELECT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_BANK_0_SELECT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/MEM_BANK_1_SELECT" type="array">
+      <obj_property name="ElementShortName">MEM_BANK_1_SELECT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_BANK_1_SELECT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/MEM_BANK_2_SELECT" type="array">
+      <obj_property name="ElementShortName">MEM_BANK_2_SELECT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_BANK_2_SELECT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/matrix_bank_memory_inst/MEM_BANK_3_SELECT" type="array">
+      <obj_property name="ElementShortName">MEM_BANK_3_SELECT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_BANK_3_SELECT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/product_0_w" type="array">
+      <obj_property name="ElementShortName">product_0_w[63:0]</obj_property>
+      <obj_property name="ObjectShortName">product_0_w[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/product_1_w" type="array">
+      <obj_property name="ElementShortName">product_1_w[63:0]</obj_property>
+      <obj_property name="ObjectShortName">product_1_w[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/product_2_w" type="array">
+      <obj_property name="ElementShortName">product_2_w[63:0]</obj_property>
+      <obj_property name="ObjectShortName">product_2_w[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/product_3_w" type="array">
+      <obj_property name="ElementShortName">product_3_w[63:0]</obj_property>
+      <obj_property name="ObjectShortName">product_3_w[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/sum_0_w" type="array">
+      <obj_property name="ElementShortName">sum_0_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sum_0_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/sum_1_w" type="array">
+      <obj_property name="ElementShortName">sum_1_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sum_1_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/sum_2_w" type="array">
+      <obj_property name="ElementShortName">sum_2_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sum_2_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/datapath_inst/DWIDTH" type="array">
+      <obj_property name="ElementShortName">DWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/DWIDTH" type="array">
+      <obj_property name="ElementShortName">DWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/WAWIDTH" type="array">
+      <obj_property name="ElementShortName">WAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/RAWIDTH" type="array">
+      <obj_property name="ElementShortName">RAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/MAWIDTH" type="array">
+      <obj_property name="ElementShortName">MAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/VAWIDTH" type="array">
+      <obj_property name="ElementShortName">VAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/s_IDLE" type="array">
+      <obj_property name="ElementShortName">s_IDLE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_IDLE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/s_LOAD" type="array">
+      <obj_property name="ElementShortName">s_LOAD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_LOAD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/s_EXEC" type="array">
+      <obj_property name="ElementShortName">s_EXEC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_EXEC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/controller_inst/s_READ" type="array">
+      <obj_property name="ElementShortName">s_READ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_READ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/DWIDTH" type="array">
+      <obj_property name="ElementShortName">DWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/WAWIDTH" type="array">
+      <obj_property name="ElementShortName">WAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/RAWIDTH" type="array">
+      <obj_property name="ElementShortName">RAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/MAWIDTH" type="array">
+      <obj_property name="ElementShortName">MAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VAWIDTH" type="array">
+      <obj_property name="ElementShortName">VAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/s_IDLE" type="array">
+      <obj_property name="ElementShortName">s_IDLE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_IDLE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/s_LOAD" type="array">
+      <obj_property name="ElementShortName">s_LOAD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_LOAD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/s_EXEC" type="array">
+      <obj_property name="ElementShortName">s_EXEC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_EXEC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/s_READ" type="array">
+      <obj_property name="ElementShortName">s_READ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_READ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/LOAD_BASE_ADDR" type="array">
+      <obj_property name="ElementShortName">LOAD_BASE_ADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LOAD_BASE_ADDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/START_BASE_ADDR" type="array">
+      <obj_property name="ElementShortName">START_BASE_ADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">START_BASE_ADDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/DONE_BASE_ADDR" type="array">
+      <obj_property name="ElementShortName">DONE_BASE_ADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DONE_BASE_ADDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/MATRIX_MEM_BASE_ADDR" type="array">
+      <obj_property name="ElementShortName">MATRIX_MEM_BASE_ADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MATRIX_MEM_BASE_ADDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VI_MEM_BASE_ADDR" type="array">
+      <obj_property name="ElementShortName">VI_MEM_BASE_ADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VI_MEM_BASE_ADDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/COMPLETE_BASE_ADDR" type="array">
+      <obj_property name="ElementShortName">COMPLETE_BASE_ADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">COMPLETE_BASE_ADDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/dut/arbiter_inst/VO_MEM_BASE_ADDR" type="array">
+      <obj_property name="ElementShortName">VO_MEM_BASE_ADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VO_MEM_BASE_ADDR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/DWIDTH" type="array">
+      <obj_property name="ElementShortName">DWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/WAWIDTH" type="array">
+      <obj_property name="ElementShortName">WAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/RAWIDTH" type="array">
+      <obj_property name="ElementShortName">RAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/MAWIDTH" type="array">
+      <obj_property name="ElementShortName">MAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/VAWIDTH" type="array">
+      <obj_property name="ElementShortName">VAWIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">VAWIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/TEST_COUNT" type="array">
+      <obj_property name="ElementShortName">TEST_COUNT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">TEST_COUNT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/INPUT_WORDS_PER_TEST" type="array">
+      <obj_property name="ElementShortName">INPUT_WORDS_PER_TEST[31:0]</obj_property>
+      <obj_property name="ObjectShortName">INPUT_WORDS_PER_TEST[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/GOLDEN_WORDS_PER_TEST" type="array">
+      <obj_property name="ElementShortName">GOLDEN_WORDS_PER_TEST[31:0]</obj_property>
+      <obj_property name="ObjectShortName">GOLDEN_WORDS_PER_TEST[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/LOAD_FLAG_ADDR_BASE" type="array">
+      <obj_property name="ElementShortName">LOAD_FLAG_ADDR_BASE[6:0]</obj_property>
+      <obj_property name="ObjectShortName">LOAD_FLAG_ADDR_BASE[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/START_FLAG_ADDR_BASE" type="array">
+      <obj_property name="ElementShortName">START_FLAG_ADDR_BASE[6:0]</obj_property>
+      <obj_property name="ObjectShortName">START_FLAG_ADDR_BASE[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/DONE_FLAG_ADDR_BASE" type="array">
+      <obj_property name="ElementShortName">DONE_FLAG_ADDR_BASE[6:0]</obj_property>
+      <obj_property name="ObjectShortName">DONE_FLAG_ADDR_BASE[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/MATRIX_MEM_ADDR_BASE" type="array">
+      <obj_property name="ElementShortName">MATRIX_MEM_ADDR_BASE[6:0]</obj_property>
+      <obj_property name="ObjectShortName">MATRIX_MEM_ADDR_BASE[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/VECTOR_MEM_ADDR_BASE" type="array">
+      <obj_property name="ElementShortName">VECTOR_MEM_ADDR_BASE[6:0]</obj_property>
+      <obj_property name="ObjectShortName">VECTOR_MEM_ADDR_BASE[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/COMPLETE_ADDR_BASE" type="array">
+      <obj_property name="ElementShortName">COMPLETE_ADDR_BASE[2:0]</obj_property>
+      <obj_property name="ObjectShortName">COMPLETE_ADDR_BASE[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_Matrix_Vector_4x4_Top/OVECTOR_MEM_ADDR_BASE" type="array">
+      <obj_property name="ElementShortName">OVECTOR_MEM_ADDR_BASE[2:0]</obj_property>
+      <obj_property name="ObjectShortName">OVECTOR_MEM_ADDR_BASE[2:0]</obj_property>
+   </wvobject>
+</wave_config>
